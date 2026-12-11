@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+chroma/
+.env
+*.pem
+*.key
+kubeconfig*
+admin.conf
+*.kubeconfig

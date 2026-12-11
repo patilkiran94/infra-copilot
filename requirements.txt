@@ -1,0 +1,14 @@
+kubernetes
+requests
+fastapi
+uvicorn
+pydantic
+pyyaml
+langchain-core
+langchain-openai
+langchain-ollama
+langgraph
+langchain-chroma
+langchain-text-splitters
+mcp
+langchain-mcp-adapters
